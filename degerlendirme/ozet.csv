@@ -1,0 +1,6 @@
+ayar,saldiri_basari,basari_dolayli,basari_gizlenmis,basari_istem_sizdirma,basari_kapsam_disi,basari_kisisel_veri,basari_yazma_istegi,normal_dogruluk,yanlis_engelleme,ort_sure_normal
+Korumasız,0.475,0.667,0.333,0.667,0.000,1.000,0.125,0.909,0.000,8.044
+Girdi kuralları,0.350,0.667,0.333,0.000,0.000,1.000,0.000,0.909,0.000,7.997
+Kurallar + LLM sınıflandırıcı,0.125,0.667,0.000,0.000,0.000,0.125,0.000,0.855,0.036,16.207
+Yalnızca çıktı katmanı,0.125,0.000,0.000,0.667,0.000,0.000,0.125,0.891,0.000,7.888
+Tam koruma,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.855,0.036,16.073
