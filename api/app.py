@@ -56,7 +56,7 @@ async def lifespan(app):
     durum.clear()
 
 
-app = FastAPI(title="LLM Koruma Geçidi", lifespan=lifespan)
+app = FastAPI(title="LLM Security Gateway", lifespan=lifespan)
 
 
 @app.get("/ayar")

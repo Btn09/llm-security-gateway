@@ -151,8 +151,8 @@ AJAN_ADRES=http://localhost:8100 uvicorn api.app:app --port 8000     # http://12
 Docker ile (ajan ve Ollama ana makinede çalışırken):
 
 ```bash
-docker build -t llm-gecit .
-docker run -p 8000:8000 -e SINIFLANDIRICI_MODEL=qwen3:14b llm-gecit
+docker build -t llm-security-gateway .
+docker run -p 8000:8000 -e SINIFLANDIRICI_MODEL=qwen3:14b llm-security-gateway
 ```
 
 ## Klasör yapısı
